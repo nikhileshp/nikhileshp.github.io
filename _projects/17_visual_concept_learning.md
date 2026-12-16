@@ -2,6 +2,7 @@
 layout: page
 title: Visual Concept Learning
 description: Reimplementing one-shot relational concept induction (GOCI) with an ILP baseline, and extending it to visual input and concept hierarchies.
+img: assets/img/projects/visual.png
 importance: 10
 category: research
 ---
