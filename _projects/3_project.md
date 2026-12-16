@@ -1,5 +1,6 @@
 ---
 layout: page
+published: false  # kept offline for now; set to true to show again
 title: Hierarchical-AutoToS (HAToS)
 description: Extension of AutoToS to multi-agent planning through hierarchical code synthesis.
 img: assets/img/projects/hatos.png
