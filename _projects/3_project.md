@@ -2,7 +2,6 @@
 layout: page
 title: Hierarchical-AutoToS (HAToS)
 description: Extension of AutoToS to multi-agent planning through hierarchical code synthesis.
-img: assets/img/7.jpg
 importance: 3
 category: research
 ---

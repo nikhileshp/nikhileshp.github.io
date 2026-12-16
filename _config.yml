@@ -8,12 +8,14 @@ middle_name:
 last_name: Prabhakar
 email: nikhilesh.prabhakar@utdallas.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Nikhilesh Prabhakar is a CS Ph.D. student at The University of Texas at Dallas (StARLinG Lab)
+  working on reinforcement learning and neurosymbolic AI: interpretable policies, learning from
+  human guidance, and relational multi-agent systems.
 footer_text: >
-  &nbsp; Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
-  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+  Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>.
+  Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+
+keywords: Nikhilesh Prabhakar, neurosymbolic AI, reinforcement learning, relational reinforcement learning, multi-agent systems, planning, UT Dallas, StARLinG Lab
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: np_logo.jpeg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -63,9 +65,9 @@ max_width: 1140px   # matches chess-clone container width
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://nikhileshp.github.io/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -121,9 +123,9 @@ bing_site_verification:  # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: My blog # blog_name will be displayed in your blog page
+blog_name: Blog # blog_name will be displayed in your blog page
 blog_nav_title: blog # your blog must have a title for it to be displayed in the nav bar
-blog_description: Welcome to my blog! <br> Below are a few of my articles of papers that I have read
+blog_description: Notes on papers I have been reading.
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -172,11 +174,11 @@ collections:
     output: true
     permalink: /news/:path/
   projects:
-    output: false
-    # permalink: /projects/:path/
+    output: true
+    permalink: /projects/:path/
 
 announcements:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
@@ -209,6 +211,13 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - CONTRIBUTING.md
+  - LICENSE
+  - Dockerfile
+  - docker-compose.yml
+  - docker-local.yml
+  - blog.txt
+  - _pages/unused_pages
 keep_files:
   - CNAME
   - .nojekyll
@@ -353,7 +362,7 @@ enable_google_analytics:    false  # enables google analytics
 enable_panelbear_analytics: false  # enables panelbear analytics
 enable_google_verification: false  # enables google site verification
 enable_bing_verification:   false  # enables bing site verification
-enable_masonry:             true   # enables automatic project cards arrangement
+enable_masonry:             false  # project cards use a CSS grid instead
 enable_math:                true   # enables math typesetting (uses MathJax)
 enable_tooltips:            true  # enables automatic tooltip links generated
                                    # for each section titles on pages and posts

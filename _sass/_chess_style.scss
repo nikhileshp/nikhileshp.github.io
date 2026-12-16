@@ -22,22 +22,46 @@ html body {
   line-height: 1.7;
 }
 
+// Rule: every heading (h1-h6 and Bootstrap's .h1-.h6 helpers) is Google Sans;
+// all other text is Roboto. Publication titles are treated as headings too.
 html body h1,
 html body h2,
 html body h3,
 html body h4,
 html body h5,
 html body h6,
-.h1, .h2, .h3, .h4, .h5, .h6,
-html body .navbar-brand,
-html body .post-title,
-html body .header-bar h1,
-html body .card-title,
-html body .publications .title,
-html body .projects .card-title {
+html body .h1,
+html body .h2,
+html body .h3,
+html body .h4,
+html body .h5,
+html body .h6,
+html body .publications .title {
   font-family: $font-title !important;
   letter-spacing: -0.005em;
   color: var(--global-text-color);
+}
+
+// Third-party components that ship their own font stacks (Bootstrap tooltips
+// and popovers use the system stack, the profile address block used monospace).
+html body .tooltip,
+html body .popover,
+html body .profile .address {
+  font-family: $font-text !important;
+}
+
+// Blog/archive banner heading keeps the text colour rather than the theme accent.
+html body .header-bar h1 {
+  color: var(--global-text-color);
+}
+
+// Descriptive text under the blog heading: not a heading, so Roboto.
+.header-bar .blog-description {
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+  margin: 0.75rem auto 0;
+  max-width: 40em;
 }
 
 // Google Sans is wider than Roboto Slab was; give publication titles a
@@ -273,7 +297,7 @@ footer.sticky-bottom {
   background: var(--global-theme-color);
   color: var(--global-bg-color);
   text-align: center;
-  font-family: $font-title;
+  font-family: $font-text;
   font-weight: 500;
   font-size: 0.85rem;
   margin-right: 0.5rem;
@@ -293,4 +317,116 @@ footer.sticky-bottom {
 .cv-pdf-links a:hover,
 .course-box:hover {
   transform: translateY(-1px);
+}
+
+// ─── CV: keep table text readable in dark mode ──────────────────────────────
+// theme.js adds Bootstrap's .table-dark to every table when the dark theme is
+// active; MDB then dims the cell text almost to the background. Pin the cell
+// colour to the theme text colour instead.
+.cv .card table,
+.cv .card table.table-dark {
+  td,
+  th,
+  td.text {
+    color: var(--global-text-color);
+    background-color: transparent;
+  }
+}
+
+// ─── Projects: text-first cards on a responsive grid ────────────────────────
+// Masonry is disabled (see enable_masonry in _config.yml); the grid is pure CSS
+// so it reflows cleanly at every viewport and needs no image to look complete.
+.projects .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.projects .grid-sizer {
+  display: none;
+}
+
+.projects .grid-item {
+  width: auto;
+  margin-bottom: 0;
+
+  > a {
+    display: block;
+    height: 100%;
+  }
+
+  .card {
+    height: 100%;
+    border: 1px solid var(--global-divider-color);
+    border-top: 3px solid var(--global-theme-color);
+    border-radius: 0.5rem;
+    box-shadow: none;
+    transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
+  }
+
+  .card-body {
+    padding: 1.25rem 1.4rem 1.1rem;
+  }
+
+  .card-title {
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.35;
+    margin-bottom: 0.6rem;
+    border-bottom: 0;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--global-text-color-light);
+  }
+
+  .card-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .card:hover .card-title a {
+    color: var(--global-theme-color);
+  }
+
+  // Sits above the stretched title link so it stays clickable.
+  .card-links {
+    position: relative;
+    z-index: 2;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .card-link {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--global-divider-color);
+
+    &:hover {
+      color: var(--global-theme-color);
+      border-bottom-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
+
+// ─── Home: selected publications block ──────────────────────────────────────
+.post article > h2 a {
+  text-decoration: none;
+
+  &:hover {
+    color: var(--global-theme-color) !important;
+  }
+}
+
+.post article .publications {
+  margin-top: 0;
 }
