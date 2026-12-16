@@ -11,18 +11,29 @@
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D. / M.S. in Computer Science
+    - title: Ph.D. in Computer Science
       institution: University of Texas at Dallas
-      year: 2020 - Present
+      year: 2022 - Present
       description:
         - "Advisor: Dr. Sriraam Natarajan (StARLing Lab)."
+        - "Research focus: Neuro-symbolic AI, Automated Planning, Reinforcement Learning."
+        - "Expected defense: Spring 2027."
+    - title: M.S. in Computer Science
+      institution: University of Texas at Dallas
+      year: 2020 - 2022
+      description:
         - "Jonsson School Graduate Fellowship."
-        - "Research focus: Neuro-symbolic AI, Interpretable Policy Learning, Reinforcement Learning."
     - title: B.Tech. in Computer Science
       institution: Vellore Institute of Technology
       year: 2016 - 2020
       description:
         - "CGPA - 9.23/10."
+
+- title: Honors & Awards
+  type: list
+  contents:
+    - "<b>Best Poster Award, Foundational AI</b>, UT Dallas ECS AI Days, 2026. For <i>Neurosymbolic Imitation Learning with Human Guidance: A Privileged Information Approach</i>."
+    - "<b>Jonsson School Graduate Fellowship</b>, UT Dallas, 2020."
 
 - title: Coursework
   type: course_boxes
@@ -44,17 +55,25 @@
         - Computer Networks
         - Theory of Computation
         - Compiler Design
+    - title: Online (DeepLearning.AI)
+      items:
+        - Reinforcement Learning from Human Feedback
+        - Generative AI with Large Language Models
+        - Pretraining LLMs
+        - How Diffusion Models Work
 
 - title: Academic Interests
   type: course_boxes
   contents:
     - items:
         - Neuro-symbolic AI
-        - Interpretable Policy Learning
+        - Automated Planning
         - Reinforcement Learning
-        - Sample-efficient Learning
+        - Agentic AI
         - Multi-agent Systems
-        - Planning
+        - Interpretable Policy Learning
+        - Learning from Human Feedback
+        - Sample-efficient Learning
 
 - title: Experience
   type: grouped_time_table
@@ -64,13 +83,13 @@
         - title: Graduate Research Assistant
           institution: StARLing Lab, University of Texas at Dallas
           year: 2023 - Present
-          summary: Developed neuro-symbolic and relational RL frameworks for multi-agent systems, resulting in publications at AAMAS, AAAI, and FUSION.
+          summary: Developed neuro-symbolic and relational RL frameworks for multi-agent systems, resulting in publications at AAMAS, AAAI, FUSION, and IJCLR. Co-developed research with collaborators at Oregon State University and TU Darmstadt.
     - title: Professional
       items:
         - title: Workflow Chair
           institution: AAAI-24, Vancouver
           year: 2024
-          summary: Managed paper workflows for the 38th AAAI Conference.
+          summary: Coordinated paper-review workflows for the main technical track and the AISI and SRRAI special tracks of the 38th AAAI Conference.
         - title: ML Consultant
           institution: Careband
           year: Summer 2021
@@ -95,4 +114,5 @@
   contents:
     - "<u>Programming:</u> Python, C++, PDDL, SQL, ASP (Clingo), Java, R"
     - "<u>Libraries & Frameworks:</u> PyTorch, BoostSRL, OpenAI Gymnasium, OpenCV, Scikit-learn, MuJoCo/MJX, JAX"
+    - "<u>Research Topics:</u> Reinforcement Learning, Multi-agent Systems, Task Planning, Neuro-symbolic AI, Imitation Learning, RLHF, Large Language Models, Transformers, Diffusion Models (DDPM, Diffusion Policy)"
     - "<u>Tools:</u> Git, LaTeX"
