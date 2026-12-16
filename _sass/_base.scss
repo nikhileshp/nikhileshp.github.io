@@ -1101,11 +1101,25 @@ nav[data-toggle="toc"] {
   }
 }
 
-// Year and category headings: readable muted text instead of the divider color
-.publications h2.year,
-.projects h2.category {
+// Year and category headings: small, left-aligned labels with one rule above.
+// Overrides the theme's right-aligned headings, whose negative bottom margin
+// pulled the next paper up so the heading's rule ran through its title.
+html body .post .publications h2.year,
+html body .post .projects h2.category {
   color: var(--global-text-color-light);
-  font-size: 1.25rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: left;
+  margin: 2rem 0 1rem;
+  padding: 0.75rem 0 0;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 0;
+}
+html body .post .publications h2.year:first-child,
+html body .post .projects h2.category:first-child {
+  margin-top: 0;
+  border-top: 0;
+  padding-top: 0;
 }
 
 // Award line under a publication
