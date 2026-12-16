@@ -23,4 +23,4 @@ I'm a CS Ph.D. student at the University of Texas at Dallas, working in the [StA
 
 Lately that has meant using external knowledge to decide how a task decomposes, learning skills and policies that generalize beyond the tasks they were trained on, and asking an expert the right questions when demonstrations are scarce.
 
-I expect to finish my Ph.D. in Fall 2027 and am looking for research scientist and postdoctoral roles starting then. If you'd like to collaborate or talk about a role, [email me](mailto:nikhilesh.prabhakar@utdallas.edu). Outside research I play a lot of chess, and built a [chess bot you can play against](/chess-clone/).
+I expect to finish my Ph.D. in Fall 2027 and am looking for research scientist and postdoctoral roles starting then. If you'd like to collaborate or talk about a role, [email me](mailto:nikhilesh.prabhakar@utdallas.edu).
