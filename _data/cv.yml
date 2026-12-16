@@ -29,6 +29,17 @@
       description:
         - "CGPA - 9.23/10."
 
+- title: Publications
+  type: list
+  contents:
+    - "<b>N. Prabhakar</b>, V. Balaji, A. Karanam, K. Kersting, S. Natarajan. <i>Neurosymbolic Imitation Learning with Human Guidance: A Privileged Information Approach.</i> IJCLR, 2026."
+    - "<b>N. Prabhakar</b>, P. Tenali, W. Abudeye Fernandez, S. Borah, A. Karanam, E. Blasch, P. Sundaravadivel, S. Natarajan. <i>On the Transferability of Agricultural Weed Detection Under Cross-Field Distribution Shift.</i> DDDAS, 2026."
+    - "F. Golivand Darvishvand, <b>N. Prabhakar</b>, A. Soni, E. L. Sanford, S. Mathur, M. A. Skinner, N. Shah, L. Raman, S. Natarajan. <i>Support-Constrained Offline Policy Improvement for Pediatric ECMO from Limited Clinical Data.</i> NeurIPS Workshop on World Models for High-Stakes Health, 2026."
+    - "<b>N. Prabhakar</b>, R. Singh, H. Kokel, S. Natarajan, P. Tadepalli. <i>Combining Planning and Reinforcement Learning for Solving Relational Multiagent Domains.</i> AAMAS, 2025."
+    - "<b>N. Prabhakar</b>, R. Singh, H. Kokel, S. Natarajan, P. Tadepalli. <i>Exploiting Relational Planning and Task-Specific Abstractions for Multiagent Reinforcement Learning.</i> AAAI Workshop on Planning and Reinforcement Learning (PRL), 2024."
+    - "H. Kokel, <b>N. Prabhakar</b>, B. Ravindran, E. Blasch, P. Tadepalli, S. Natarajan. <i>Hybrid Deep RePReL: Integrating Relational Planning and Reinforcement Learning for Information Fusion.</i> FUSION, 2022."
+    - "<b>N. Prabhakar</b>, L. J. Anbarasi. <i>Analysis of the Complex Air Transport Network: A Global Perspective.</i> Social Network Analysis and Mining, 2021."
+
 - title: Honors & Awards
   type: list
   contents:
@@ -88,7 +99,7 @@
         - title: Graduate Research Assistant
           institution: StARLing Lab, University of Texas at Dallas
           year: 2024 - Present
-          summary: Developed neuro-symbolic and relational RL frameworks for multi-agent systems, resulting in publications at AAMAS, AAAI, FUSION, and IJCLR. Co-developed research with collaborators at Oregon State University and TU Darmstadt.
+          summary: Developed neuro-symbolic and relational RL frameworks for multi-agent systems, resulting in publications at AAMAS, IJCLR, DDDAS, AAAI-W, and FUSION. Co-developed research with collaborators at Oregon State University and TU Darmstadt.
     - title: Service
       items:
         - title: Program Committee
