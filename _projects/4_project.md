@@ -2,7 +2,7 @@
 layout: page
 title: Neurosymbolic Imitation Learning with Human Attention
 description: End-to-end neurosymbolic framework treating expert gaze as privileged information for imitation learning.
-importance: 9
+importance: 11
 category: research
 github: https://github.com/nikhileshp/Gaze-Based-Neurosymbolic-Imitation-Learner
 ---

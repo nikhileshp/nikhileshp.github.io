@@ -2,7 +2,7 @@
 layout: page
 title: Language-Grounded Patch-Token Reweighting for Manipulation
 description: Does reweighting frozen foundation-model patch tokens with a text-prompted mask improve compositional generalization of a diffusion policy?
-importance: 3
+importance: 6
 category: research
 ---
 

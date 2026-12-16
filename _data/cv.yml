@@ -17,7 +17,7 @@
       description:
         - "Advisor: Dr. Sriraam Natarajan (StARLing Lab)."
         - "Research focus: Neuro-symbolic AI, Automated Planning, Reinforcement Learning."
-        - "Expected defense: Spring 2027."
+        - "Expected completion: Fall 2027."
     - title: M.S. in Computer Science
       institution: University of Texas at Dallas
       year: 2020 - 2022
@@ -74,16 +74,29 @@
         - Interpretable Policy Learning
         - Learning from Human Feedback
         - Sample-efficient Learning
+        - Conformal Grounding of Symbolic Predicates
 
 - title: Experience
   type: grouped_time_table
   contents:
     - title: Research
       items:
+        - title: Graduate Research Intern
+          institution: Air Force Research Laboratory (via Griffiss Institute)
+          year: Sep 2026 - Apr 2027
+          summary: Conformal prediction sets grounding three-valued (true / false / unknown) predicates for a relational planner under weather and time-of-day distribution shift in driving (CARLA / SHIFT).
         - title: Graduate Research Assistant
           institution: StARLing Lab, University of Texas at Dallas
           year: 2024 - Present
           summary: Developed neuro-symbolic and relational RL frameworks for multi-agent systems, resulting in publications at AAMAS, AAAI, FUSION, and IJCLR. Co-developed research with collaborators at Oregon State University and TU Darmstadt.
+    - title: Service
+      items:
+        - title: Program Committee
+          institution: ICAPS 2027
+          year: 2027
+        - title: Reviewer
+          institution: ACM IKDD CODS 2026
+          year: 2026
     - title: Professional
       items:
         - title: Workflow Chair
@@ -103,7 +116,7 @@
         - title: Graduate Teaching Assistant
           institution: University of Texas at Dallas
           year: 2021 - 2023
-          summary: Machine Learning (CS6375); Digital Logic (CS4341).
+          summary: Machine Learning (CS6375); Digital Logic (CS4341). Exam grading, Machine Learning, Fall 2026.
         - title: Undergraduate Teaching Assistant
           institution: Vellore Institute of Technology
           year: Fall 2019

@@ -2,7 +2,7 @@
 layout: page
 title: Active Querying for Learning Action Models from Few Demonstrations
 description: Learning symbolic action models when demonstrations are scarce but an expert can be asked questions.
-importance: 1
+importance: 3
 category: research
 ---
 

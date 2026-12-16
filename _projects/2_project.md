@@ -2,7 +2,7 @@
 layout: page
 title: Automated Predicate Discovery for Relational RL
 description: Discovering relational symbolic abstractions from RL experience without hand-written domain knowledge.
-importance: 5
+importance: 7
 category: research
 ---
 

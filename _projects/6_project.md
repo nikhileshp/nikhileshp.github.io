@@ -2,7 +2,7 @@
 layout: page
 title: Computational Logic Wordle Solver
 description: Automated Wordle solver using Answer Set Programming (Clingo).
-importance: 11
+importance: 13
 category: fun
 ---
 
