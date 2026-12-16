@@ -5,7 +5,7 @@ title: Multi-Agent Drone Swarm for Precision Agriculture
 description: A relational planner as a structured prior for decentralized multi-agent RL with closed-loop perception.
 img: assets/img/projects/drone_swarm.png
 importance: 4
-category: research
+category: current research
 ---
 
 *2026 - Present*
