@@ -10,6 +10,11 @@ layout: default
           </header>
 
           <article>
+            {%- if page.collection == 'projects' and page.img %}
+            <div class="project-hero">
+              {% include figure.html path=page.img alt=page.title class="img-fluid" zoomable=true %}
+            </div>
+            {%- endif %}
             {{ content }}
           </article>
 

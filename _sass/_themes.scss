@@ -9,14 +9,14 @@
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #212529;                   // chess-clone --fg
   --global-text-color-light: #4a4f55;             // chess-clone --fg-soft
-  --global-text-color-mute: #828589;              // chess-clone --fg-mute
-  --global-theme-color: #{$blue-color};           // #0076df
-  --global-hover-color: #{$blue-color};
+  --global-text-color-mute: #5f6368;              // darker for contrast on white
+  --global-theme-color: #{$orange-color-deep};    // site orange, deepened for white bg
+  --global-hover-color: #{$blue-color-dark};      // site teal
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$white-color};
-  --global-footer-text-color: #828589;
+  --global-footer-text-color: #5f6368;
   --global-footer-link-color: #4a4f55;
-  --global-distill-app-color: #828589;
+  --global-distill-app-color: #5f6368;
   --global-divider-color: #e1e1de;                // chess-clone --rule
   --global-card-bg-color: #{$white-color};
 
@@ -63,7 +63,8 @@ html[data-theme='dark'] {
   --global-footer-link-color: #{$white-color};
   --global-distill-app-color: #{$grey-color-light};
   --global-divider-color: #898996;
-  --global-card-bg-color: #{$grey-900};
+  --global-card-bg-color: #{$teal-card-dark};
+  --global-text-color-mute: #c3ccd0;
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
