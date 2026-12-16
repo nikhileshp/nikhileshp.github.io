@@ -148,6 +148,12 @@ blockquote {
     margin-right: 0;
     margin-left: 0;
   }
+  // smaller photo on phones so the bio starts on the first screen
+  .profile {
+    width: 55%;
+    margin: 0 auto 1rem !important;
+    float: none !important;
+  }
 }
 
 @media (min-width: 576px) {
@@ -1093,4 +1099,19 @@ nav[data-toggle="toc"] {
       color: var(--global-danger-block-title);
     }
   }
+}
+
+// Year and category headings: readable muted text instead of the divider color
+.publications h2.year,
+.projects h2.category {
+  color: var(--global-text-color-light);
+  font-size: 1.25rem;
+}
+
+// Award line under a publication
+.publications .award {
+  color: var(--global-theme-color);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 0.15rem;
 }

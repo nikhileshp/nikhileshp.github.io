@@ -4,7 +4,7 @@ title: Neurosymbolic Bi-level Planning for Multi-UAV Wildfire Response
 description: Partially observable multi-agent testbed and bi-level planner for a heterogeneous UAV + helicopter wildfire-response team.
 img: assets/img/projects/wildfire.png
 importance: 5
-category: research
+category: current research
 ---
 
 *Mar 2026 - Present*
