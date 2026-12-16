@@ -10,6 +10,10 @@ on:
       - master
       - main
   workflow_dispatch:
+  # Rebuild daily so new paper notes added in Notion show up on the blog
+  # without needing a code push.
+  schedule:
+    - cron: '0 11 * * *'
 
 permissions:
   contents: write
@@ -25,6 +29,10 @@ jobs:
       with:
         ruby-version: '3.2.1'
         bundler-cache: true
+    - name: Install ImageMagick
+      # Needed by jekyll-imagemagick to make the responsive .webp images;
+      # ubuntu-latest no longer ships it, so those images were 404ing.
+      run: sudo apt-get update && sudo apt-get install -y imagemagick
     - name: Install and Build 🔧
       env:
         NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
