@@ -2,6 +2,7 @@
 layout: page
 title: Procedural Concept Induction from Video Scene Graphs
 description: Neurosymbolic framework that induces procedural concepts as interpretable logical rules from egocentric cooking video.
+img: assets/img/projects/procedural.png
 importance: 8
 category: research
 ---

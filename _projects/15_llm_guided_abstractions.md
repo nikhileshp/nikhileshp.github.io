@@ -2,6 +2,7 @@
 layout: page
 title: LLM-Guided Refinement of Relational Abstractions
 description: Refining an initial theory of what each operator's state depends on, from a PDDL model or an LLM, using logged transition data.
+img: assets/img/projects/llm_abs.png
 importance: 1
 category: research
 ---

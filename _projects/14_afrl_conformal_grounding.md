@@ -2,6 +2,7 @@
 layout: page
 title: Conformal Grounding of Symbolic Predicates for Planning
 description: Calibrated three-valued predicate grounding for a relational planner under weather and time-of-day shift in driving (AFRL internship).
+img: assets/img/projects/afrl.png
 importance: 0
 category: research
 ---

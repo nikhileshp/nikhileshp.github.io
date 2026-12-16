@@ -2,6 +2,7 @@
 layout: page
 title: Diffusion Policy for Continuous Control
 description: Reproduction of Diffusion Policy (Chi et al., RSS 2023) on PushT and MuJoCo HalfCheetah.
+img: assets/img/projects/diffusion.png
 importance: 12
 category: fun
 ---

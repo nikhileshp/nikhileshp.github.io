@@ -2,6 +2,7 @@
 layout: page
 title: "Relational World Models: Lifting Programmatic Experts Across Games"
 description: Replacing per-game, type-indexed world-model programs with lifted rules over functional roles that transfer across Atari games.
+img: assets/img/projects/role_world.png
 importance: 2
 category: research
 ---

@@ -430,3 +430,18 @@ footer.sticky-bottom {
 .post article .publications {
   margin-top: 0;
 }
+
+// Project card thumbnails: figures and diagrams come in many aspect ratios,
+// so show each whole on a white panel of fixed height.
+.projects .card figure {
+  margin: 0;
+  background: #fff;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.projects .card figure img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  padding: 0.5rem;
+}
