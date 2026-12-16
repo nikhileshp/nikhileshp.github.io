@@ -10,13 +10,17 @@ on:
       - master
       - main
   workflow_dispatch:
+  # Rebuild daily so new paper notes added in Notion show up on the blog
+  # without needing a code push.
+  schedule:
+    - cron: '0 11 * * *'
 
 permissions:
   contents: write
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # setup-ruby has no Ruby 3.2.1 build for ubuntu-26.04 (now ubuntu-latest)
     steps:
     - name: Checkout 🛎️
       uses: actions/checkout@v3
@@ -25,16 +29,10 @@ jobs:
       with:
         ruby-version: '3.2.1'
         bundler-cache: true
-    - name: Debug secret resolution
-      env:
-        NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
-      run: |
-        echo "NOTION_API_KEY length: ${#NOTION_API_KEY}"
-        if [ -z "$NOTION_API_KEY" ]; then
-          echo "RESULT: secret did NOT resolve (empty/missing)"
-        else
-          echo "RESULT: secret resolved (non-empty); first 4 chars: ${NOTION_API_KEY:0:4}***"
-        fi
+    - name: Install ImageMagick
+      # Needed by jekyll-imagemagick to make the responsive .webp images;
+      # ubuntu-latest no longer ships it, so those images were 404ing.
+      run: sudo apt-get update && sudo apt-get install -y imagemagick
     - name: Install and Build 🔧
       env:
         NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}

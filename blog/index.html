@@ -21,7 +21,7 @@ pagination:
   {% if blog_name_size > 0 or blog_description_size > 0 %}
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
+    <p class="blog-description">{{ site.blog_description }}</p>
   </div>
   {% endif %}
 
@@ -59,7 +59,7 @@ pagination:
 {%- endif -%}
         <h3>
         {% if post.redirect == blank %}
-          <a class="post-title" href="{{ site.baseurl }}">{{ post.title }}</a>
+          <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
         {% else %}
           {% if post.redirect contains '://' %}
             <a class="post-title" href="{{ post.redirect }}" target="_blank">{{ post.title }}</a>
@@ -110,4 +110,4 @@ pagination:
 
   {% include pagination.html %}
 
-</div> -->
+</div>

@@ -1,6 +1,16 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
+# Venue abbreviations used in _bibliography/papers.bib (abbr={...}).
+# The badge links to the venue homepage.
+"AAMAS":
+  url: https://www.ifaamas.org/
+"AAAI-W":
+  url: https://prl-theworkshop.github.io/
+"MLHC":
+  url: https://mlhc.org/
+"FUSION":
+  url: https://isif.org/
+"SNAM":
+  url: https://link.springer.com/journal/13278
+"NeurIPS-W":
+  url: https://neurips.cc/
+"DDDAS":
+  url: https://dddas2026.cs.rutgers.edu/
