@@ -17,3 +17,10 @@ A neural perception module grounds raw Atari frames into probabilistic first-ord
 Unlike pixel-level regularization methods (e.g., GABRIL), gaze operates at the *symbolic grounding level*, filtering which relational atoms enter reasoning.
 
 **Results:** Achieves 2.5× the score of the unmodulated baseline and 20× behavior cloning on Asterix, matching full-data performance with 10% of training data.
+
+## References
+
+1. N. Prabhakar et al. *Neurosymbolic Imitation Learning with Human Guidance: A Privileged Information Approach.* IJCLR 2026. [[arXiv](https://arxiv.org/abs/2605.07166)]
+2. A. Banayeeanzade et al. *GABRIL: Gaze-Based Regularization for Mitigating Causal Confusion in Imitation Learning.* 2025. [[arXiv](https://arxiv.org/abs/2507.19647)]
+3. R. Zhang et al. *Atari-HEAD: Atari Human Eye-Tracking and Demonstration Dataset.* 2019. [[arXiv](https://arxiv.org/abs/1903.06754)]
+4. Q. Delfosse et al. *Interpretable and Explainable Logical Policies via Neurally Guided Symbolic Abstraction* (NUDGE). 2023. [[arXiv](https://arxiv.org/abs/2306.01439)]
